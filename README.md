@@ -5,6 +5,11 @@ Amaç: Ekranda rastgele konumlarda beliren kaplumbağaya tıklayarak 30 saniyede
 
 ---
 
+> ⚠️ **Not:** Bu proje, temel sürümüdür ve geliştirme aşamasındadır.  
+> İlerleyen süreçte oyun mekaniği, görsellik, skor kaydı, zorluk seviyeleri ve ses özellikleri gibi unsurların eklenmesi planlanmaktadır.
+
+---
+
 ## 🎮 Oyun Özellikleri
 
 - 🐢 Ekranda rastgele konumda beliren büyük bir kaplumbağa
@@ -62,5 +67,5 @@ LinkedIn: [linkedin.com/in/berkdnmz](https://linkedin.com/in/berkdnmz)
 
 ## 📝 Lisans
 
-Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.  
 Dilediğiniz gibi kullanabilir, geliştirebilir ve paylaşabilirsiniz.
